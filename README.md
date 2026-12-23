@@ -14,3 +14,4 @@ Keep the sheet private: it holds customers' personal details.
 
 ## Replace before going live
 Images in images/ (low-resolution crops from the mockup), phone number (index.html and script.js), social links, plots.csv.
+Updated website design.
