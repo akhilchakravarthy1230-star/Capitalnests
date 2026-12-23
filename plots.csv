@@ -1,0 +1,12 @@
+project,plot_id,title,size_sqft,dimensions,facing,price,status,image_path
+golden,A-101,Corner Premium Plot,1200,30x40 ft,East,₹48 Lakhs,Available,images/plot1.jpg
+golden,B-204,Park Facing Plot,1500,30x50 ft,North,₹62 Lakhs,Fast Selling,images/plot2.jpg
+golden,C-112,Standard Avenue Plot,1200,30x40 ft,West,₹45 Lakhs,Available,images/plot3.jpg
+golden,D-305,Executive Corner Plot,2400,40x60 ft,East-North,₹95 Lakhs,Available,images/plot4.jpg
+golden,E-401,Grand Villa Plot,4000,50x80 ft,North,₹1.60 Cr,Limited,images/plot5.jpg
+akhil,AK-101,Corner Premium Plot,1200,30x40 ft,East,₹48 Lakhs,Available,images/plot1.jpg
+akhil,AK-102,Park Facing Plot,1500,30x50 ft,North,₹62 Lakhs,Fast Selling,images/plot2.jpg
+akhil,AK-103,Standard Avenue Plot,1200,30x40 ft,West,₹45 Lakhs,Available,images/plot3.jpg
+adithya,AD-101,Corner Premium Plot,1200,30x40 ft,East,₹48 Lakhs,Available,images/plot1.jpg
+adithya,AD-102,Park Facing Plot,1500,30x50 ft,North,₹62 Lakhs,Fast Selling,images/plot2.jpg
+adithya,AD-103,Standard Avenue Plot,1200,30x40 ft,West,₹45 Lakhs,Available,images/plot3.jpg

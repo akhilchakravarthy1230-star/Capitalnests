@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital Nests | Golden Meadows Plots, Mangalagiri</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600&family=Dancing+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home"><span>⌂</span><div><b>CAPITAL NESTS</b><small>Your Dream. Our Commitment.</small></div></a>
+  <button class="menu" aria-label="Menu">☰</button>
+  <nav><a class="on" href="#home">Home</a><a href="#projects">Our Projects</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#projects">Gallery</a><a href="#contact">Contact</a></nav>
+  <a class="btn wa" data-wa>Chat on WhatsApp</a>
+</header>
+
+<section id="home" class="hero">
+  <button class="arrow prev" aria-label="Previous slide">‹</button>
+  <div>
+    <p>Welcome to Capital Nests</p>
+    <h1><span id="line1">Find Your Place.</span><em id="line2">Build Your Future.</em></h1>
+    <p class="sub">Premium Residential Plots in Mulapadu,<br>Mangalagiri – Andhra Pradesh</p>
+    <a class="btn gold" id="explore" href="project.html?p=golden">Explore Golden Meadows →</a> <a class="btn line" href="#about">Know More</a>
+  </div>
+  <button class="arrow next" aria-label="Next slide">›</button>
+  <p class="pin">📍 Mulapadu,<br>Mangalagiri</p>
+</section>
+
+<section id="about" class="consult">
+  <img src="images/consultant.jpg" alt="Adithya Chakravarthy, property consultant">
+  <div class="center">
+    <h4 class="rule">MEET YOUR PROPERTY CONSULTANT</h4>
+    <h2>ADITHYA Chakravarthy</h2><strong>Property Consultant</strong>
+    <p>Helping you find the right property and home loan options with complete transparency and personal attention.</p>
+    <ul class="icons"><li><i>🏠</i>Real Estate Consultation</li><li><i>🤝</i>Home Loan Assistance</li><li><i>🛡️</i>Trusted Guidance</li></ul>
+    <a class="btn gold" data-wa>Contact Adithya →</a>
+  </div>
+  <div class="about">
+    <h2>About Capital Nests</h2>
+    <p>We are committed to helping you find the perfect property in one of the most promising locations – Mulapadu, Mangalagiri. With expertise in real estate and home loans, we make your dream of owning a home a reality.</p>
+    <ul class="ticks"><li>Prime Location</li><li>Transparent Dealings</li><li>Dedicated Support</li></ul>
+  </div>
+</section>
+
+<section class="cards" id="projects"><h2>Our Projects</h2><div id="cards"></div></section>
+
+<section id="project" class="project">
+  <div>
+    <span class="script">Our Project</span><h2>Golden Meadows</h2><strong>📍 Mulapadu, Mangalagiri</strong>
+    <p>A perfect blend of nature, connectivity and modern living.</p>
+    <button class="btn gold" onclick="location.href='project.html?p=golden'">View Project Details →</button>
+  </div>
+  <div class="panel"><h3>Project Highlights</h3>
+    <ul class="icons"><li><i>🌲</i>Beautiful Landscaping</li><li><i>🛣️</i>Wide Internal Roads</li><li><i>🛡️</i>Secure Community</li><li><i>📍</i>Strategic Location</li></ul>
+  </div>
+</section>
+
+<section class="split">
+  <div>
+    <h2 class="rule">Plot Availability</h2>
+    <p class="legend"><span class="g">●</span> Available <span class="r">●</span> Sold</p>
+    <div class="availability">
+      <div><img src="images/layout.jpg" alt="Golden Meadows layout"><div id="plots"></div></div>
+      <div class="own"><h3>Own Your Plot Today</h3><p>Limited plots available in our premium layout. Book your site now for a better tomorrow.</p><button class="btn navy" data-enquire="Plot enquiry">Enquire Now →</button></div>
+    </div>
+  </div>
+  <div id="services">
+    <h2 class="rule">Our Services</h2>
+    <ul class="icons big"><li><i>🏠</i>Real Estate Consultation</li><li><i>₹</i>Home Loan Assistance</li><li><i>📊</i>Investment Guidance</li></ul>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <div><h2>Let’s Build Your Dream Together</h2><p>Get in touch with us for enquiries, site visits and expert advice.</p>
+    <a class="btn gold" href="tel:+919966660698">Call Now<br>+91 9966660698</a> <a class="btn wa" data-wa>Chat on WhatsApp</a></div>
+  <div class="brand"><span>⌂</span><b>CAPITAL NESTS</b><small>Your Dream. Our Commitment.</small></div>
+</section>
+<footer><span>© 2026 Capital Nests. All Rights Reserved.</span><span>📍 Mulapadu, Mangalagiri, Andhra Pradesh</span><span><a href="#">YouTube</a> <a href="#">Instagram</a> <a href="#">Facebook</a> <a href="#">LinkedIn</a></span></footer>
+
+<dialog>
+  <form id="lead">
+    <button type="button" class="close" aria-label="Close">×</button>
+    <h3>Enquire about Golden Meadows</h3>
+    <input name="interest" readonly aria-label="Enquiry for">
+    <input name="name" placeholder="Full name" aria-label="Full name" required>
+    <input name="phone" type="tel" placeholder="Mobile number" aria-label="Mobile number" pattern="[0-9+ \-]{10,15}" required>
+    <input name="email" type="email" placeholder="Email (optional)" aria-label="Email">
+    <select name="need" aria-label="I am looking for"><option>Buying a plot</option><option>Home loan assistance</option><option>Site visit</option><option>Investment guidance</option></select>
+    <textarea name="message" placeholder="Message (optional)" aria-label="Message"></textarea>
+    <label><input type="checkbox" required> I agree to be contacted about my enquiry.</label>
+    <button class="btn gold">Submit details</button>
+    <p id="status" role="status"></p>
+  </form>
+</dialog>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

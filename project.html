@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital Nests | Golden Meadows Plots, Mangalagiri</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600&family=Dancing+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html#home"><span>⌂</span><div><b>CAPITAL NESTS</b><small>Your Dream. Our Commitment.</small></div></a>
+  <button class="menu" aria-label="Menu">☰</button>
+  <nav><a href="index.html#home">Home</a><a href="index.html#projects">Our Projects</a><a href="index.html#services">Services</a><a href="index.html#about">About Us</a><a href="index.html#projects">Gallery</a><a href="index.html#contact">Contact</a></nav>
+  <a class="btn wa" data-wa>Chat on WhatsApp</a>
+</header>
+
+<main>
+<section class="banner"><h1 id="pname"></h1><p id="pplace"></p><p id="pabout"></p><br><a class="btn gold" href="#available">View plots</a> <button class="btn line" style="background:none;color:#fff" id="visit">Book a site visit</button></section>
+<section class="band" id="available"><h2>Plots</h2><div class="grid" id="list"></div></section>
+<section class="band" style="background:var(--sand)"><h2 id="whytitle"></h2><div class="grid" id="why"></div></section>
+</main>
+<footer><span>© 2026 Capital Nests. All Rights Reserved.</span><span>📍 Mulapadu, Mangalagiri, Andhra Pradesh</span><span><a href="#">YouTube</a> <a href="#">Instagram</a> <a href="#">Facebook</a> <a href="#">LinkedIn</a></span></footer>
+
+<dialog>
+  <form id="lead">
+    <button type="button" class="close" aria-label="Close">×</button>
+    <h3>Enquire about Golden Meadows</h3>
+    <input name="interest" readonly aria-label="Enquiry for">
+    <input name="name" placeholder="Full name" aria-label="Full name" required>
+    <input name="phone" type="tel" placeholder="Mobile number" aria-label="Mobile number" pattern="[0-9+ \-]{10,15}" required>
+    <input name="email" type="email" placeholder="Email (optional)" aria-label="Email">
+    <select name="need" aria-label="I am looking for"><option>Buying a plot</option><option>Home loan assistance</option><option>Site visit</option><option>Investment guidance</option></select>
+    <textarea name="message" placeholder="Message (optional)" aria-label="Message"></textarea>
+    <label><input type="checkbox" required> I agree to be contacted about my enquiry.</label>
+    <button class="btn gold">Submit details</button>
+    <p id="status" role="status"></p>
+  </form>
+</dialog>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
